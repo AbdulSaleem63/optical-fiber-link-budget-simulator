@@ -48,7 +48,7 @@ $$P_{\text{rx}} = P_{\text{tx}} - L_{\text{total}}, \qquad M_{\text{link}} = P_{
 ## 3. Visual & Console Verification
 
 ### Attenuation & Power Budget Curves
-![Optical Link Analysis](media/optical_link_analysis.png)
+![Optical Link Analysis](Media/optical_link_analysis.png)
 
 ### Console Link Budget Report
-![Console Report](media/report.png)
+![Console Report](Media/report.png)
